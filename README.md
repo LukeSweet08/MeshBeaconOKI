@@ -1,4 +1,3 @@
-\
 # MeshBeacon OKI
 
 > **Originally based on the work of Sal Mancuso (W6SAL) and the MeshBeacon project:**  
